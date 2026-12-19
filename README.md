@@ -12,7 +12,24 @@ I build automated, secure cloud delivery and AI tools that work on real data, an
 | 🛡️ **Security** | Pipeline and cloud security, ethical hacking | EC-Council CCSE · CEH v12 · CHFI, GitHub Actions hardening, OIDC, least privilege |
 | 🤖 **AI automation** | Assistants over your own documents, LLM apps | Azure OpenAI, LangChain, Claude, RAG, Python |
 
-## Projects
+## Platform & SRE projects
+
+Each one has tests, hardened CI (SHA-pinned actions, least-privilege tokens) and a README that says what is and isn't verified.
+
+| Project | What it shows |
+|---|---|
+| [**slo-as-code**](https://github.com/Aleem8088/slo-as-code) | SLOs in YAML → Prometheus multi-window burn-rate alerts and Grafana dashboards; the alerts themselves are unit-tested with promtool |
+| [**progressive-delivery-canary**](https://github.com/Aleem8088/progressive-delivery-canary) | Argo Rollouts canary gated on Prometheus success rate and p95; on kind, a good version is promoted and a bad one is aborted automatically |
+| [**gitops-platform-blueprint**](https://github.com/Aleem8088/gitops-platform-blueprint) | Argo CD app-of-apps for a whole platform: pinned add-ons, Kyverno policies, team namespaces, PR-based dev → staging → prod promotion |
+| [**terraform-azure-aks-landing-zone**](https://github.com/Aleem8088/terraform-azure-aks-landing-zone) | Terraform modules for a private, locked-down AKS platform; `terraform test` with mocked providers, checkov, OIDC plan and approval-gated apply |
+| [**otel-observability-stack**](https://github.com/Aleem8088/otel-observability-stack) | OpenTelemetry metrics, logs and traces, correlated in Grafana (Prometheus, Loki, Tempo), with tail sampling, SLO alerts and runbooks |
+| [**preview-env-operator**](https://github.com/Aleem8088/preview-env-operator) | Kubernetes operator in Go: a quota- and NetworkPolicy-fenced preview environment per pull request, deleted when its TTL expires |
+| [**policy-guardrails**](https://github.com/Aleem8088/policy-guardrails) | OPA/Rego policies for Kubernetes, Terraform plans, Dockerfiles and GitHub Actions, with expiring waivers, SARIF and a reusable Action |
+| [**golden-path-service-template**](https://github.com/Aleem8088/golden-path-service-template) | Copier template that scaffolds a service with Helm chart, hardened CI, SBOM, SLOs and a runbook; every variant is built and deployed in CI |
+| [**incident-autopilot**](https://github.com/Aleem8088/incident-autopilot) | Alertmanager → incidents with a timeline, guarded runbook auto-remediation (dry-run, allowlist, cooldowns, approvals) and postmortem drafts |
+| [**kube-rightsizer**](https://github.com/Aleem8088/kube-rightsizer) | Go CLI that compares real CPU/memory usage from Prometheus with Kubernetes requests and recommends right-sized values with estimated savings |
+
+## More projects
 
 | Project | What it shows |
 |---|---|
