@@ -44,10 +44,13 @@ Each one has tests, hardened CI (SHA-pinned actions, least-privilege tokens) and
 
 ## Certifications
 
-- Anthropic: Claude Certified Architect – Foundations; Claude in Amazon Bedrock; Claude on Google Cloud; Building with the Claude API
-- Oracle: OCI 2025 Generative AI Professional; OCI 2025 AI Foundations Associate
-- EC-Council: Certified Cloud Security Engineer (CCSE); Certified Ethical Hacker (CEH v12); CHFI
-- Cognitive Class: Containers, Kubernetes and OpenShift
+| Field | Certifications |
+|---|---|
+| **Security** (EC-Council) | Certified Cloud Security Engineer (CCSE) · Certified Ethical Hacker (CEH v12) · Computer Hacking Forensic Investigator (CHFI) · Certified Network Defender (CND) |
+| **Cloud** (Oracle) | OCI 2025 Certified DevOps Professional · Certified Generative AI Professional · Certified AI Foundations Associate |
+| **AI engineering** (Anthropic) | Claude Certified Architect: Professional and Foundations · Claude Certified Developer: Professional and Foundations · Claude Certified Associate: Foundations |
+
+Courses: Building with the Claude API, Claude in Amazon Bedrock, Claude on Google Cloud (Anthropic); Containers, Kubernetes and OpenShift (Cognitive Class).
 
 ## Currently
 
